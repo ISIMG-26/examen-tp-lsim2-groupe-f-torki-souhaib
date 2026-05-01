@@ -7,11 +7,7 @@
 
 ## 👥 Membres du groupe
 
-| Nom & Prénom | Section |
-|---|---|
-| _(à compléter)_ | Groupe _ |
-| _(à compléter)_ | Groupe _ |
-| _(à compléter)_ | Groupe _ |
+| Torki Souhaib| 2 lsim F|
 
 ---
 
